@@ -14,3 +14,5 @@ Here is the documentation.
 
 ![Rick and Morty animation](https://github.com/vvidova/technical-writing-practice-vanina/blob/main/rick_and_morty.jpg)
 ![A random bird](https://github.com/vvidova/technical-writing-practice-vanina/blob/main/bird.jpg)
+
+If you happen to have any questions, contact me on [vaninakvidova@gmail.com ](mailto:vaninakvidova@gmail.com )
