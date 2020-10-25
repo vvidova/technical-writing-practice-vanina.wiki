@@ -2,8 +2,7 @@
 1. [Title](https://github.com/vvidova/technical-writing-practice-vanina/wiki/Vanina's-First-Technical-Writing-Example#title)
 2. [Sib-title](https://github.com/vvidova/technical-writing-practice-vanina/wiki/Vanina's-First-Technical-Writing-Example#sub-title)
 3. [Table](https://github.com/vvidova/technical-writing-practice-vanina/wiki/Vanina's-First-Technical-Writing-Example#table)
-4. [Title](#title)
-5. [Sub-title](#sub-title)
+
 
 # Title  
 ## Sub-title
