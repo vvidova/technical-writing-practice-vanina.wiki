@@ -12,3 +12,5 @@ Here is the documentation.
 | col1 text2 | col2 text2 | col3 text2 | 
 | col1 text3 | col2 text3 | col3 text3 | 
 
+![Rick and Morty animation](https://github.com/vvidova/technical-writing-practice-vanina/blob/main/rick_and_morty.jpg)
+
