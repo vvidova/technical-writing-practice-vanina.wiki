@@ -6,3 +6,8 @@
 ## Sub-title
 Here is the documentation.
 # Table
+| Term| Description | col3 | col4
+--- | --- | --- | ---
+| Term1| Description1 | col3 text | col4 text
+| Term2| Description2 | col3 text | col4 text
+| Term3| Description3 | col3 text | col4 text
