@@ -1,11 +1,11 @@
-# Page content
+# Page Content
 1. [Title](https://github.com/vvidova/technical-writing-practice-vanina/wiki/Vanina's-First-Technical-Writing-Example#document-title)
 2. [Sibtitle](https://github.com/vvidova/technical-writing-practice-vanina/wiki/Vanina's-First-Technical-Writing-Example#document-subtitle)
 3. [Table](https://github.com/vvidova/technical-writing-practice-vanina/wiki/Vanina's-First-Technical-Writing-Example#table)
 
 
-# Document title
-## Document subtitle
+# Document Title
+## Document Subtitle
 Here is the documentation.
 # Table
 | col1 | col2 | col3 | 
