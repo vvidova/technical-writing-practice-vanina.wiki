@@ -8,8 +8,8 @@ In order to open an existing document, you need to:
 
 ### Steps
 1. Open Microsoft Excel 
-2. Choose File from the menu
-3. Locate your existing document by selecting "Open"
+2. Choose the File tab from the menu
+3. Locate the existing document by selecting the Open tab
 4. Double click on the existing document
 
 ### Result
