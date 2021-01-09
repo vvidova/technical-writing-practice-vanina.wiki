@@ -1,11 +1,11 @@
-# About Calculator
+## About Calculator
 _This document guides you through the steps of using the Calculator app._
 
 The Calculator app allows you to do the most simple mathematical calculations. 
 
 It performs arithmetic operations on numbers, such as addition, subtraction, multiplication, and division.
 
-# How to use the Calculator App
+## How to use the Calculator App
 1. [Open the Calculator app](https://github.com/vvidova/technical-writing-practice-vanina/wiki/_new#open-the-calculator-app)
 2. [The most basic operations and their keys](https://github.com/vvidova/technical-writing-practice-vanina/wiki/_new#basic-operations-and-their-keys)
 3. [Addition ](https://github.com/vvidova/technical-writing-practice-vanina/wiki/_new#addition)
@@ -14,32 +14,32 @@ It performs arithmetic operations on numbers, such as addition, subtraction, mul
 6. [Division](https://github.com/vvidova/technical-writing-practice-vanina/wiki/_new#division)
 
 
-# Open the Calculator app
+## Open the Calculator app
 You must start the Calculator app from the Home screen by choosing it.
 
-# The most basic operations and their keys:
+## The most basic operations and their keys:
 
 * addition +
 * subtraction -
 * multiplication *
 * division /
 
-## Addition
+### Addition
 1. Start the application
 2. Enter the first number
 3. Choose plus sign key (+) 
 
-##  Subtraction
+###  Subtraction
 1. Start the application
 2. Enter the first number
 3. Choose minus sign key (-)
 
-##  Multiplication
+###  Multiplication
 1. Start the application
 2. Enter the first number
 3. Choose the asterisk key (*)
 
-##  Division
+###  Division
 1. Start the application
 2. Enter the first number
 3. Choose the forward slash key (/)
