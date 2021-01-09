@@ -20,7 +20,7 @@ In order to follow the steps outlines below, you must first:
 8.  Click on "Open"
 
 ## Result
-As a result after following the steps you will have an emoji added to the Discord server.
+As a result after following the steps you will have added an emoji to the Discord server.
 ## Example
 In this section example on performing the steps to achieve the expected result.
 1.  Open Discord
