@@ -11,7 +11,7 @@ In order to follow the steps outlines below, you must first:
 ## Steps
 
 1.  Open Discord
-2.  Click on your Discord server
+2.  Click on the Discord server
 3.  Click on the name of the Discord server in the upper right
 4.  Click on "Server Settings"
 5.  Click on "Emoji"  
