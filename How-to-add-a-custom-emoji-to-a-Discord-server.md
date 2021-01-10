@@ -12,7 +12,7 @@ In order to follow the steps outlines below, you must first:
 
 1.  Open Discord
 2.  Click on the Discord server
-3.  Click on the name of the Discord server in the upper right
+3.  Click on the name of the Discord server in the upper left
 4.  Click on "Server Settings"
 5.  Click on "Emoji"  
 6.  Click on "Upload Emoji"
